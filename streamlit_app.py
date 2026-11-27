@@ -67,7 +67,7 @@ PROJECTS = [
         "description": "An AI-powered system for detecting bottles.",
         "image": "ai_bottle_detection_only.png",
         "image_alt": "AI bottle detection system preview",
-        "url": "https://ai-bottle-detection-system.onrender.com/",
+        "url": "https://ai-bottle-detection-system-1z2r.onrender.com",
     },
 
     {
