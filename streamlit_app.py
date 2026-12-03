@@ -91,7 +91,7 @@ PROJECTS = [
     {
         "number": "05",
         "name": "OMINX - AI Powered intelligence Supply Chain Control Tower",
-        "description": "In progress",
+        "description": "An AI-powered supply chain control tower for product distribution and supply chain management.",
         "image": "supply_chain_logo.png",
         "image_alt": "AI-powered product distribution and supply chain management logo",
         "url": "https://omnix-ai.streamlit.app",
