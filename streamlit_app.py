@@ -60,9 +60,18 @@ PROJECTS = [
         "image_alt": "Multi-Model Bioprocess Control Dashboard logo",
         "url": "https://multi-modal-bioprocess-digital-twin.streamlit.app",
     },
+    {
+            "number": "02",
+            "name": "OMINX - AI Powered intelligence Supply Chain Control Tower",
+            "description": "An AI-powered supply chain control tower for product distribution and supply chain management.",
+            "image": "supply_chain_logo.png",
+            "image_alt": "AI-powered product distribution and supply chain management logo",
+            "url": "https://omnix-ai.streamlit.app",
+    },
+    
 
     {
-        "number": "02",
+        "number": "03",
         "name": "AI Bottle Detection System",
         "description": "An AI-powered system for detecting bottles.",
         "image": "ai_bottle_detection_only.png",
@@ -71,31 +80,25 @@ PROJECTS = [
     },
 
     {
-        "number": "03",
+        "number": "04",
         "name": "AI-Based Beverage Quality Prediction",
         "description": "",
         "image": "beverage_quality_prediction_logo.png",
         "image_alt": "Beverage quality prediction and analysis logo",
         "url": "https://beverage-quality-control-ec7m.onrender.com",
     },
-
     {
-        "number": "04",
-        "name": "CFD Data-Driven Machine Learning Surrogate Model for Stirred Tank Bioreactor",
-        "description": "In progress",
-        "image": "bioreactor_cfd_ml_surrogate_logo_icon.png",
-        "image_alt": "Stirred tank bioreactor and machine learning logo",
-        "url": "",
+            "number": "05",
+            "name": "CFD Data-Driven Machine Learning Surrogate Model for Stirred Tank Bioreactor",
+            "description": "In progress",
+            "image": "bioreactor_cfd_ml_surrogate_logo_icon.png",
+            "image_alt": "Stirred tank bioreactor and machine learning logo",
+            "url": "",
     },
 
-    {
-        "number": "05",
-        "name": "OMINX - AI Powered intelligence Supply Chain Control Tower",
-        "description": "An AI-powered supply chain control tower for product distribution and supply chain management.",
-        "image": "supply_chain_logo.png",
-        "image_alt": "AI-powered product distribution and supply chain management logo",
-        "url": "https://omnix-ai.streamlit.app",
-    },
+    
+
+    
 
 ]
 
